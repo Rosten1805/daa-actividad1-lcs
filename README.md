@@ -1,5 +1,8 @@
 # Subsecuencia común más larga (LCS): tres enfoques
 
+**Profesor:** Bernardo Ronquillo Japón
+**Fecha:** 26/11/2026
+
 Código de la Actividad 1 de *Diseño Avanzado de Algoritmos*. Se comparan tres
 implementaciones del cálculo de la LCS de dos cadenas:
 
